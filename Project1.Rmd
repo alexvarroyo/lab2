@@ -22,7 +22,7 @@ The data presented is abstracted from the [Coffee Quality Institute](https://dat
 
 ```{r echo=FALSE}
 library(readr)
-Project1_coffee <- read.csv('Project1_coffee.csv')
+Project1_coffee <- read.csv('/Users/jadelightfoot/Downloads/Project1_coffee.csv')
 library(kableExtra)
 library(ggplot2)
 library(RColorBrewer)
