@@ -2,12 +2,8 @@
 title: "Project 1"
 author: "Alex Arroyo"
 date: "2023/09/18"
-output:
-  html_document:
-    toc: yes
-    toc_float: yes
-  pdf_document:
-    toc: yes
+output: html_document
+  
 ---
 
 ```{r setup, include=FALSE}
